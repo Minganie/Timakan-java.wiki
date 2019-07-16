@@ -26,7 +26,7 @@ Il est possible d'ajouter ou modifier une station météorologique à l'aide des
 
 ## Caméras de surveillance
 Il est possible d'ajouter ou modifier une caméra de surveillance à l'aide des outils usuels de QGIS. Prenez toutefois note des éléments suivants:
-* L'adresse IP *doit* être exacte.
+* L'adresse IP *doit* être exacte. Elle peut être du format ip seulement (par exemple, 203.12.52.132) ou être du format ip+port (par exemple, 203.21.52.124:2565).
 * L'ajout d'une nouvelle caméra de surveillance, si elle possède le même utilisateur et code d'accès que la caméra existante, ne requiert pas d'autre modification que son ajout par QGIS. Si l'utilisateur et le code d'accès sont différents, votre administrateur système doit effectuer cette modification pour vous.
 
 # Erreurs fréquentes:
