@@ -29,6 +29,13 @@ Il est possible d'ajouter ou modifier une caméra de surveillance à l'aide des 
 * L'adresse IP *doit* être exacte. Elle peut être du format ip seulement (par exemple, 203.12.52.132) ou être du format ip+port (par exemple, 203.21.52.124:2565).
 * L'ajout d'une nouvelle caméra de surveillance, si elle possède le même utilisateur et code d'accès que la caméra existante, ne requiert pas d'autre modification que son ajout par QGIS. Si l'utilisateur et le code d'accès sont différents, votre administrateur système doit effectuer cette modification pour vous.
 
+# Accès aux données brutes
+1. Télécharger pgAdmin https://www.pgadmin.org/download/ (Windows, dernière version, cliquer sur le lien ...x86.exe, pas ...x86.exe.asc)
+2. Demander à votre administratrice système de vous fournir un utilisateur Linux.
+3. Demander à votre administratrice système de vous fournir un utilisateur Postgres.
+4. Dans pgAdmin, créer un nouveau serveur avec les options suivantes:
+5. Les données brutes peuvent être consultées dans Servers > hydrometeocharlevoix > Databases > timakan > schemas > public > views, où chaque vue porte le numéro de série de la station.
+
 # Erreurs fréquentes:
 * Un courriel de données envoyées par une station non présente dans la base de données provoquera l'envoi d'un courriel d'avertissement à la sécurité publique.
 * Un courriel de données présentant des erreurs de cohérence des données, comme un numéro de senseur manquant, provoquera l'envoi d'un courriel d'avertissement à la sécurité publique.
