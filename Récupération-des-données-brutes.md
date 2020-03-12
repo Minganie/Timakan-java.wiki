@@ -9,7 +9,8 @@
 6. (Optionel) Presser le bouton "Save public key". Sauvegarder la clé avec un nom et à un endroit de votre choix. La convention est de donner une extension .pub aux clés publiques.
 7. Presser le bouton "Save private key". Sauvegarder la clé avec un nom et à un endroit de votre choix où vous serez en mesure de la retrouver plus tard.
 
-**IMPORTANT**
+**===IMPORTANT===**
+
 **NE JAMAIS PARTAGER OU TRANSPORTER VOTRE CLÉ PRIVÉE**. Ne l'envoyez pas par courriel, ne la mettez pas sur une clé USB, ne la passez pas sur le réseau interne. Si vous avez besoin d'accéder aux données brutes à partir de deux ordinateurs, générez une clé sur chacun et envoyez les deux clés PUBLIQUES (qui commencent par ssh-rsa) à votre administratrice système. Ça la dérange pas, promis.
 
 ## Installer pgAdmin
