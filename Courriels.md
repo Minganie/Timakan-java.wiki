@@ -1,7 +1,7 @@
 # Client régulier
 Afin de se connecter au serveur de courriel avec un client régulier comme Thunderbird, saisir l'adresse de courriel et le mot de passe, puis cliquer sur "Configuration manuelle". Ensuite, choisir les options suivantes:
 
-![Configuration pour Thunderbird](https://raw.githubusercontent.com/Minganie/Timakan/master/Thunderbird.png)
+![Configuration pour Thunderbird](https://raw.githubusercontent.com/Minganie/Timakan/master/wiki_resources/Thunderbird.png)
 # Sondes Solinst
 Pour les sondes, ça se traduit comme ça:
 ## User Information
