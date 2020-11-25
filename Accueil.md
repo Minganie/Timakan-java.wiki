@@ -2,32 +2,7 @@ Bienvenue sur le wiki pour Timakan!
 
 # Utilisation:
 * Consulter la page web!
-* Créer/modifier les stations à l'aide de QGIS, tel que spécifié dans la section ci-bas.
-
-# Édition des stations:
-Chaque station météorologique peut afficher des données de l'un de trois fournisseurs; de plus, ça doit être "Info-Climat", pas "info-climat" ou "Info-Cimat". Ceci implique qu'il y a des *restrictions* à respecter lors de l'édition des stations.
-
-Le logiciel QGIS offre une interface raisonnable afin d'assurer le respect de ces contraintes. Malheureusement, ceci ne se fait pas automatiquement; il faut configurer le projet .qgs et cette configuration n'est pas triviale pour un non-informaticien. Le projet "Éditeur de stations.qgs" est déjà configuré de la manière appropriée, il est donc fortement conseillé de l'utiliser lorsque l'édition des stations est nécessaire.
-
-Lors de l'ouverture du projet "Éditeur de stations.qgs", un nom d'utilisateur et un mot de passe seront demandés afin de se connecter à la base de données "Timakan" sous Postgres. Utiliser un utilisateur détenant les permissions "timakan_stations_editor", par exemple pbourdon.
-
-## Stations de niveau d'eau
-Il est possible d'ajouter ou modifier une station de niveau d'eau à l'aide des outils usuels de QGIS. Prenez toutefois note des éléments suivants:
-* Pour ajouter une nouvelle station, vous *devez* inscrire le numéro de série et l'adresse courriel exacts, de même que les niveaux de surveillance et de débordement. Si vous laissez les champs vides, le logiciel ne vous laissera pas créer la station. Si vous mettez des données bidon, vous causerez des erreurs lors de la mise à jour des données qui inonderont la boîte de courriel de la sécurité publique toutes les *cinq minutes*.
-* Si vous changez l'adresse courriel ou le mot de passe de la boîte de courriel Home Station, vous *devez* en aviser l'administrateur système.
-* L'ajout d'une nouvelle station ne requiert pas d'autre ajustement que l'ajout par QGIS.
-
-## Stations météorologiques
-Il est possible d'ajouter ou modifier une station météorologique à l'aide des outils usuels de QGIS. Prenez toutefois note des éléments suivants:
-* Le champ "*publisher*" est un champ spécial, puisqu'il ne peut prendre que trois valeurs prédéterminées. Le projet "Éditeur de station" est configuré pour forcer le respect de cette contrainte.
-* Puisque l'ajout d'un nouveau fournisseur de données requiert un changement du code, la contribution de votre administrateur système est requise pour ajouter un nouveau fournisseur.
-* Le *numéro de série* doit absolument être exact pour les stations d'Info-climat et de Weather Underground.
-* L'*URL* doit absolument être exact pour les stations d'Environnement Canada.
-
-## Caméras de surveillance
-Il est possible d'ajouter ou modifier une caméra de surveillance à l'aide des outils usuels de QGIS. Prenez toutefois note des éléments suivants:
-* L'adresse IP *doit* être exacte. Elle peut être du format ip seulement (par exemple, 203.12.52.132) ou être du format ip+port (par exemple, 203.21.52.124:2565).
-* L'ajout d'une nouvelle caméra de surveillance, si elle possède le même utilisateur, le même code d'accès et la même adresse IP qu'une caméra existante (ip seulement), ne requiert pas d'autre modification que son ajout par QGIS. Si l'utilisateur, le code d'accès ou l'adresse IP sont différents, votre administrateur système doit effectuer cette modification pour vous.
+* Demander à l'administratrice système pour les modifications aux stations.
 
 # Erreurs fréquentes:
 * Un courriel de données envoyées par une station non présente dans la base de données provoquera l'envoi d'un courriel d'avertissement à la sécurité publique.
